@@ -92,7 +92,7 @@
 
 ### 2.3 ขั้นตอนใหม่ที่ลูกค้าแก้ราคาไม่ได้
 
-1. kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
+1. kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkklk lk 
 2. ...
 3. ...
 
